@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BioAsset</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="splash">
+  <svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="24" cy="24" r="22" fill="#ffffff"/>
+    <path d="M8 25h8l4-9 6 18 4-9h10" fill="none" stroke="#0f766e"
+          stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h1>BioAsset</h1>
+  <p>Hospital Medical Equipment &amp; Maintenance Portal</p>
+
+  <script src="js/api.js"></script>
+  <script>
+    setTimeout(() => {
+      window.location.href = getHospital() ? "dashboard.html" : "login.html";
+    }, 2800);
+  </script>
+</body>
+</html>

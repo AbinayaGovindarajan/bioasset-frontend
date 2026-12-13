@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | BioAsset</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="22" fill="#0f766e"/>
+        <path d="M8 25h8l4-9 6 18 4-9h10" fill="none" stroke="#fff"
+              stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>BioAsset</span>
+    </div>
+
+    <h1>Register your hospital</h1>
+    <p class="muted">Create an account for your BME department</p>
+
+    <div id="alert" class="alert hidden"></div>
+
+    <form id="registerForm">
+      <label>Hospital name
+        <input type="text" id="name" placeholder="City Care Hospital" required>
+      </label>
+      <div class="row">
+        <label>City
+          <input type="text" id="city" placeholder="Salem">
+        </label>
+        <label>Address
+          <input type="text" id="address" placeholder="Street, area">
+        </label>
+      </div>
+      <label>Chief BME name
+        <input type="text" id="chiefBmeName" placeholder="Your name" required>
+      </label>
+      <label>Unique handle
+        <input type="text" id="handle" placeholder="@citycare_salem" required>
+      </label>
+      <label>Email
+        <input type="email" id="email" placeholder="bme@hospital.com" required>
+      </label>
+      <label>Password (min 6 characters)
+        <input type="password" id="password" minlength="6" required>
+      </label>
+      <button class="btn" type="submit" id="submitBtn">Create account</button>
+    </form>
+
+    <p class="switch">Already registered? <a href="login.html">Login</a></p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

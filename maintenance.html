@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maintenance | BioAsset</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h2>Maintenance</h2>
+        <p class="muted">Nearest due date first</p>
+      </div>
+    </div>
+    <div class="card"><div class="table-wrap" id="list"></div></div>
+  </main>
+
+  <!-- Mark serviced popup -->
+  <div class="modal-backdrop" id="serviceModal">
+    <div class="modal">
+      <h3 id="serviceTitle">Mark as serviced</h3>
+      <div id="serviceAlert" class="alert hidden"></div>
+      <form id="serviceForm">
+        <div class="row">
+          <label>Service date <input type="date" id="sDate" required></label>
+          <label>Type
+            <select id="sType">
+              <option value="CALIBRATION">Calibration</option>
+              <option value="PREVENTIVE">Preventive</option>
+              <option value="CORRECTIVE">Corrective</option>
+            </select>
+          </label>
+        </div>
+        <label>Technician <input id="sTech" placeholder="Technician name"></label>
+        <label>Notes <textarea id="sNotes" rows="3" placeholder="What was done?"></textarea></label>
+        <div class="modal-actions">
+          <button type="button" class="btn-light" id="sCancel">Cancel</button>
+          <button type="submit" class="btn" id="sSave">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/maintenance.js"></script>
+</body>
+</html>

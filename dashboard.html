@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | BioAsset</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h2>Dashboard</h2>
+        <p class="muted" id="welcome"></p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat blue"><div class="label">Total machines</div><div class="num" id="total">-</div></div>
+      <div class="stat"><div class="label">Active devices</div><div class="num" id="active">-</div></div>
+      <div class="stat orange"><div class="label">Service due in 7 days</div><div class="num" id="dueSoon">-</div></div>
+      <div class="stat red"><div class="label">Overdue</div><div class="num" id="overdue">-</div></div>
+    </div>
+
+    <h3 class="section-title">Needs attention</h3>
+    <div class="card"><div class="table-wrap" id="attention"></div></div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
